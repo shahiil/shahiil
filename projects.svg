@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 76" width="960" height="76" font-family="Consolas, DejaVu Sans Mono, monospace">
+<style>
+@keyframes drift{to{stroke-dashoffset:-240}}
+@keyframes glow{50%{opacity:.32}}
+@keyframes shift{0%,85%,89%,100%{transform:translate(0);opacity:0}86%{transform:translate(6px,-1px);opacity:.85}88%{transform:translate(-5px,1px);opacity:.6}}
+@media(prefers-reduced-motion:no-preference){.run{animation:drift 6s linear infinite}.blink{animation:glow 1.6s ease-in-out infinite}.glitch{animation:shift 6s steps(2) infinite}}
+</style><defs><linearGradient id="g"><stop stop-color="#081526"/><stop offset=".65" stop-color="#060e1b"/><stop offset="1" stop-color="#54deff" stop-opacity=".10"/></linearGradient><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".85" fill="#54deff" opacity=".23"/></pattern></defs>
+<rect width="960" height="76" rx="10" fill="#060e1b"/><rect width="960" height="76" rx="10" fill="url(#g)"/><rect x="670" width="290" height="76" fill="url(#grid)"/><text x="28" y="46" font-size="21" fill="#54deff" font-weight="700" >shahiil@dev</text><text x="172" y="46" font-size="21" fill="#bd9fff" font-weight="400" >~ $</text><text x="229" y="46" font-size="21" fill="#e6f3ff" font-weight="700" >ls ./featured-projects</text><text x="788" y="46" font-size="20" fill="#54deff" font-weight="400" >05 repos  ↘</text></svg>
