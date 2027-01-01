@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">Shahiil Shet — Engineering workbench</title>
+<desc id="desc">A graphite and amber technical dashboard, with orbital paths and a softly animated satellite. Computer Engineering 2027; software, applied AI and cybersecurity.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171c18"/><stop offset=".6" stop-color="#111718"/><stop offset="1" stop-color="#252921"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#e6ae73"/><stop offset="1" stop-color="#7daaa0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#c7a872" stop-opacity=".18"/><stop offset="1" stop-color="#c7a872" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a5aa92" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="958" height="358" rx="16"/></clipPath>
+</defs>
+<style>
+ @keyframes orbit{to{transform:rotate(360deg)}} @keyframes pulse{50%{opacity:.45}} 
+ .sat{transform-origin:765px 178px;animation:orbit 18s linear infinite}
+ .pulse{animation:pulse 3.8s ease-in-out infinite}
+ @media(prefers-reduced-motion:reduce){.sat,.pulse{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="960" height="360" fill="url(#bg)"/>
+<rect x="592" width="368" height="360" fill="url(#grid)"/>
+<ellipse cx="768" cy="170" rx="205" ry="178" fill="url(#halo)"/>
+<path d="M0 47H960 M0 301H960" stroke="#767b6a" stroke-opacity=".32"/>
+<path d="M24 47h90 M24 301h90 M846 47h90 M846 301h90" stroke="#e6ae73" stroke-width="2"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="2" fill="#c9b18e">
+<text x="32" y="29">PORTFOLIO / ENGINEERING WORKBENCH</text><text x="925" y="29" text-anchor="end" fill="#a9bdb5">EST. 2023</text>
+</g>
+<g font-family="Inter,DejaVu Sans,Arial,sans-serif">
+  <text x="38" y="108" font-size="18" font-weight="600" fill="#e6ae73">HI, I’M</text>
+  <text x="35" y="172" font-size="60" font-weight="700" letter-spacing="-2" fill="#f3f2e8">Shahiil Shet</text>
+  <text x="38" y="209" font-size="23" font-weight="500" fill="#d4ded6">Computer Engineering · Class of 2027</text>
+  <text x="38" y="250" font-size="18" fill="#b2c4b9">I build software, explore AI, and design for security.</text>
+  <rect x="38" y="270" width="120" height="3" rx="1.5" fill="url(#line)"/>
+</g>
+<g fill="none" stroke="#8ea698">
+ <circle cx="765" cy="178" r="118" opacity=".22" stroke-dasharray="2 7"/><circle cx="765" cy="178" r="95" opacity=".27"/><circle cx="765" cy="178" r="72" opacity=".22"/>
+ <ellipse cx="765" cy="178" rx="143" ry="53" transform="rotate(-29 765 178)" stroke="#d1a56d" stroke-width="1.4" opacity=".65"/>
+ <ellipse cx="765" cy="178" rx="126" ry="42" transform="rotate(37 765 178)" stroke="#91b9ad" stroke-width="1.4" opacity=".62"/>
+ <path d="M765 62v20M765 274v20M649 178h20M861 178h20" stroke="#c1c3aa" opacity=".4"/>
+ <path d="M700 108l6 6M825 240l6 6M701 243l6-6M825 115l6-6" opacity=".45"/>
+</g>
+<g class="sat"><circle cx="765" cy="83" r="6" fill="#e6ae73"/><circle cx="765" cy="83" r="13" fill="none" stroke="#e6ae73" stroke-opacity=".4"/></g>
+<g class="pulse"><circle cx="886" cy="122" r="3.5" fill="#91b9ad"/><circle cx="643" cy="229" r="4" fill="#e6ae73"/></g>
+<path d="M765 124L812 151V205L765 232L718 205V151Z" fill="#18201c" stroke="#c9b18e" stroke-width="1.7"/>
+<path d="M765 124v54l47 27M718 151l47 27 47-27M765 178v54" fill="none" stroke="#83a69a" stroke-width="1.1" opacity=".68"/>
+<text x="765" y="186" font-size="23" font-family="DejaVu Sans Mono,monospace" fill="#f3f2e8" text-anchor="middle" font-weight="bold">&lt;/&gt;</text>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="16" font-weight="600">
+<circle cx="40" cy="332" r="4.3" fill="#e6ae73"/><text x="54" y="337" fill="#dedacf">SOFTWARE</text>
+<circle cx="224" cy="332" r="4.3" fill="#8bb4a6"/><text x="238" y="337" fill="#dedacf">APPLIED AI</text>
+<circle cx="438" cy="332" r="4.3" fill="#d4bd8d"/><text x="452" y="337" fill="#dedacf">CYBERSECURITY</text>
+<text x="925" y="337" text-anchor="end" fill="#aab9af">BUILD / TEST / REFINE</text>
+</g>
+</g><rect x="1" y="1" width="958" height="358" rx="16" fill="none" stroke="#a58b64" stroke-opacity=".65"/>
+</svg>
