@@ -1,18 +1,42 @@
-<img width="100%" src="./orbit.gif" alt="shahiil — I take “what if” a little too seriously.">
+<!-- Profile portfolio — keep the SVG and the native text in sync. -->
+<img src="./workbench.svg" width="100%" alt="Shahiil Shet — Computer Engineering, Class of 2027. Software, applied AI and cybersecurity.">
 
-<img width="100%" src="./whoami.svg" alt="About me. I’m Shahiil. I get curious, open an editor, and suddenly I’m building a whole world.  Take AirNav. The idea is simple. What if my hand were the mouse?  Once it works, I keep tweaking the motion until it feels right.">
+<p align="center">
+  <a href="https://shahiil.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shahiil-shet/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/shahiil?tab=repositories"><strong>Repositories</strong></a>
+</p>
 
-<img width="100%" src="./projects.svg" alt="Featured projects"><br>
-<a href="https://github.com/shahiil/Quantum-Vault"><img width="100%" src="./QuantumVault.svg" alt="QuantumVault — Encrypt and preview files locally on Windows. Electron / Python"></a><br>
-<a href="https://github.com/shahiil/AirNav"><img width="100%" src="./AirNav.svg" alt="AirNav — Point to move. Pinch to click. Thumbs up for the next slide. Python / MediaPipe"></a><br>
-<a href="https://github.com/shahiil/ORION"><img width="100%" src="./ORION.svg" alt="ORION — An offline AI assistant for cybersecurity across devices. FastAPI / Ollama"></a><br>
-<a href="https://github.com/shahiil/AETHON"><img width="100%" src="./AETHON.svg" alt="AETHON — Watch years unfold in a 3D world populated by AI agents. TypeScript / React"></a><br>
-<a href="https://github.com/shahiil/ChurnShield"><img width="100%" src="./ChurnShield.svg" alt="ChurnShield — Predict churn and plan how to win customers back. Flask / React"></a><br>
+## 01 / About me
 
-<img width="100%" src="./skills.svg" alt="Skills. languages Python   TypeScript   JavaScript. interfaces React   Next.js   Electron. backend FastAPI   Flask   MongoDB. ai + vision MediaPipe   PyTorch   Ollama. tooling Git   Docker">
+I'm a final-year Computer Engineering student at St. Francis Institute of Technology, Mumbai, with Honours in Cybersecurity. I like taking an idea from a rough prototype to something I can actually use. That means working across backend systems, interfaces, and applied AI, with a particular interest in privacy and security.
 
-<img width="100%" src="./log.svg" alt="24 commits through 13 Dec 2026 across the featured default branches. ChurnShield 5, AirNav 9, ORION 2, AETHON 6, QuantumVault 2.">
+I've worked on CAN-bus intrusion detection and led a three-person internship team on QuantumVault at Infotact Solutions. In 2024, my team was a **Smart India Hackathon National Finalist**, and I served as chairperson of our CSI student chapter.
 
-<p align="center"><a href="https://github.com/shahiil/Quantum-Vault/commits/main/">QuantumVault ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shahiil/AirNav/commits/main/">AirNav ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shahiil/ORION/commits/master/">ORION ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shahiil/AETHON/commits/main/">AETHON ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shahiil/ChurnShield/commits/main/">ChurnShield ↗</a></p>
+## 02 / Selected builds
 
-<p align="center"><a href="https://github.com/search?q=author%3Ashahiil+is%3Apublic&amp;type=commits&amp;s=committer-date&amp;o=desc">Latest commits ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shahiil/Quantum-Vault/releases">QuantumVault releases ↗</a> &nbsp; · &nbsp; <a href="https://github.com/shahiil?tab=repositories">All repos ↗</a></p>
+| Project | What it does | Stack / evidence |
+| :--- | :--- | :--- |
+| [**QuantumVault**](https://github.com/shahiil/Quantum-Vault) | Local file encryption, preview and recovery. Windows desktop evaluation preview built on a team internship project. | Python · Electron · ML-KEM · AES-GCM · [Release](https://github.com/shahiil/Quantum-Vault/releases) |
+| [**3Dify**](https://github.com/shahiil/3dfiy) | Converts 2D DXF blueprints into interactive 3D building models. | Python · Flask · 3D visualization · SIH 2024 National Finalist |
+| [**ORION**](https://github.com/shahiil/ORION) | Local AI assistant with Windows and Android clients, local inference and cross-device actions. | FastAPI · Ollama · Electron · React |
+| [**SaarSetu / KannadaSaar**](https://github.com/shahiil/SaarSetu) | Summarizes Kannada text and extracts keywords using an Indic transformer and NLP pipeline. | FastAPI · React · IndicBART · ROUGE evaluation |
+| [**AirNav**](https://github.com/shahiil/AirNav) | Controls the mouse and presentations with real-time hand gestures. | Python · MediaPipe · Computer vision |
+| [**AETHON**](https://github.com/shahiil/AETHON) | A 3D world populated by AI agents, exploring how simulated interactions unfold. | TypeScript · React |
+| [**ChurnShield**](https://github.com/shahiil/ChurnShield) | A machine-learning application for customer churn prediction and retention. | Flask · React |
+
+## 03 / Tools I work with
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python, JavaScript, TypeScript, C++ |
+| Backend & data | FastAPI, Flask, Node.js, Express, PostgreSQL, MongoDB, SQLite |
+| Frontend | React, Next.js, Electron, Tailwind CSS |
+| Applied AI | scikit-learn, PyTorch, MediaPipe, Ollama, Indic NLP |
+| Security & tooling | Network fundamentals, intrusion detection, cryptography, Git, Docker |
+
+## 04 / What I'm working towards
+
+I'm graduating in 2027 and open to graduate roles in **software engineering, backend development, AI/automation and cybersecurity** in Mumbai and Bengaluru. I also enjoy learning by building and sharing technical projects.
+
+<p align="center"><a href="https://github.com/search?q=author%3Ashahiil+is%3Apublic&amp;type=commits&amp;s=committer-date&amp;o=desc">Latest public commits</a> &nbsp;·&nbsp; <a href="https://shahiil.vercel.app">Explore my portfolio</a></p>
