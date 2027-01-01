@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="126" viewBox="0 0 960 126" role="img" aria-labelledby="title">
+<title id="title">Shahiil Shet · Software, AI, Security</title>
+<rect x="0.5" y="0.5" width="959" height="125" rx="8" fill="#20241f" stroke="#616859"/>
+<rect x="0" y="8" width="5" height="110" rx="2" fill="#d1ad78"/>
+<g font-family="Inter,Arial,DejaVu Sans,sans-serif">
+<text x="30" y="60" fill="#f5f3e9" font-size="42" font-weight="700" letter-spacing="-1.2">Shahiil Shet</text>
+<text x="32" y="91" font-size="18" fill="#d2d9cc">Software engineering · applied AI · cybersecurity</text>
+</g>
+<path d="M766 24V102" stroke="#5a655a"/>
+<g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="14" fill="#d1ad78" text-anchor="end">
+<text x="931" y="47">SFIT · 2027</text>
+<text x="931" y="72" fill="#c9d4c7">MUMBAI, IN</text>
+<text x="931" y="95" fill="#c9d4c7">COMPUTER ENG.</text>
+</g>
+</svg>
