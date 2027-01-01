@@ -1,42 +1,38 @@
-<!-- Profile portfolio — keep the SVG and the native text in sync. -->
-<img src="./workbench.svg" width="100%" alt="Shahiil Shet — Computer Engineering, Class of 2027. Software, applied AI and cybersecurity.">
+# Shahiil Shet
 
-<p align="center">
-  <a href="https://shahiil.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shahiil-shet/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/shahiil?tab=repositories"><strong>Repositories</strong></a>
-</p>
+**Computer Engineering '27** · Backend development · Applied AI · Cybersecurity
 
-## 01 / About me
+Final-year student at St. Francis Institute of Technology, Mumbai. I build backend services, web apps and security tools. Currently interning at Infotact Solutions.
 
-I'm a final-year Computer Engineering student at St. Francis Institute of Technology, Mumbai, with Honours in Cybersecurity. I like taking an idea from a rough prototype to something I can actually use. That means working across backend systems, interfaces, and applied AI, with a particular interest in privacy and security.
+[Portfolio](https://shahiil.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shahiil-shet/) · [All repositories](https://github.com/shahiil?tab=repositories)
 
-I've worked on CAN-bus intrusion detection and led a three-person internship team on QuantumVault at Infotact Solutions. In 2024, my team was a **Smart India Hackathon National Finalist**, and I served as chairperson of our CSI student chapter.
+## Highlights
 
-## 02 / Selected builds
+[![SIH 2024 | National Finalist](https://img.shields.io/badge/SIH%202024%20%7C%20National%20Finalist-9a6a3a?style=flat-square)](https://github.com/shahiil/3dfiy) [![Best Mini Project](https://img.shields.io/badge/Best%20Mini%20Project-9a6a3a?style=flat-square)](https://www.linkedin.com/feed/update/urn:li:activity:7523057901708402688/) [![CSI SFIT | Chairperson](https://img.shields.io/badge/CSI%20SFIT%20%7C%20Chairperson-416c66?style=flat-square)](https://www.linkedin.com/in/shahiil-shet/)
 
-| Project | What it does | Stack / evidence |
-| :--- | :--- | :--- |
-| [**QuantumVault**](https://github.com/shahiil/Quantum-Vault) | Local file encryption, preview and recovery. Windows desktop evaluation preview built on a team internship project. | Python · Electron · ML-KEM · AES-GCM · [Release](https://github.com/shahiil/Quantum-Vault/releases) |
-| [**3Dify**](https://github.com/shahiil/3dfiy) | Converts 2D DXF blueprints into interactive 3D building models. | Python · Flask · 3D visualization · SIH 2024 National Finalist |
-| [**ORION**](https://github.com/shahiil/ORION) | Local AI assistant with Windows and Android clients, local inference and cross-device actions. | FastAPI · Ollama · Electron · React |
-| [**SaarSetu / KannadaSaar**](https://github.com/shahiil/SaarSetu) | Summarizes Kannada text and extracts keywords using an Indic transformer and NLP pipeline. | FastAPI · React · IndicBART · ROUGE evaluation |
-| [**AirNav**](https://github.com/shahiil/AirNav) | Controls the mouse and presentations with real-time hand gestures. | Python · MediaPipe · Computer vision |
-| [**AETHON**](https://github.com/shahiil/AETHON) | A 3D world populated by AI agents, exploring how simulated interactions unfold. | TypeScript · React |
-| [**ChurnShield**](https://github.com/shahiil/ChurnShield) | A machine-learning application for customer churn prediction and retention. | Flask · React |
+- Smart India Hackathon 2024 national finalist — our team built 3Dify.
+- Best Mini Project, Semester III — The Cuboid, an embedded holographic assistant.
+- Chairperson, CSI SFIT (2025–26); [Django workshop facilitator](https://www.linkedin.com/feed/update/urn:li:activity:7523061188818006017/) for second-year engineering students.
+- AIG Shields Up and Deloitte Australia Cyber Job Simulations (Forage).
 
-## 03 / Tools I work with
+[![GitHub | Pull Shark](https://img.shields.io/badge/GitHub%20%7C%20Pull%20Shark-466b8a?style=flat-square)](https://github.com/shahiil?achievement=pull-shark&tab=achievements) [![GitHub | Quickdraw](https://img.shields.io/badge/GitHub%20%7C%20Quickdraw-466b8a?style=flat-square)](https://github.com/shahiil?achievement=quickdraw&tab=achievements) [![Forage | AIG Shields Up](https://img.shields.io/badge/Forage%20%7C%20AIG%20Shields%20Up-30363d?style=flat-square)](https://www.linkedin.com/in/shahiil-shet/) [![Forage | Deloitte Cyber](https://img.shields.io/badge/Forage%20%7C%20Deloitte%20Cyber-30363d?style=flat-square)](https://www.linkedin.com/in/shahiil-shet/)
 
-| Area | Technologies |
-| :--- | :--- |
-| Languages | Python, JavaScript, TypeScript, C++ |
-| Backend & data | FastAPI, Flask, Node.js, Express, PostgreSQL, MongoDB, SQLite |
-| Frontend | React, Next.js, Electron, Tailwind CSS |
-| Applied AI | scikit-learn, PyTorch, MediaPipe, Ollama, Indic NLP |
-| Security & tooling | Network fundamentals, intrusion detection, cryptography, Git, Docker |
+## Projects
 
-## 04 / What I'm working towards
+- **[QuantumVault](https://github.com/shahiil/Quantum-Vault)** — Local file encryption and recovery, built on our internship project. [Windows evaluation release](https://github.com/shahiil/Quantum-Vault/releases).
+- **[3Dify](https://github.com/shahiil/3dfiy)** — Converts 2D architectural DXF files into interactive 3D building models.
+- **[ORION](https://github.com/shahiil/ORION)** — Local AI assistant for Windows and Android, with FastAPI and Ollama.
+- **[SaarSetu](https://github.com/shahiil/SaarSetu)** — Kannada summarization and keyword extraction using Indic transformers.
+- **[AirNav](https://github.com/shahiil/AirNav)** — Hand gesture control for desktop and presentations using MediaPipe.
+- **[AETHON](https://github.com/shahiil/AETHON)** — Experimental 3D simulation populated by AI agents.
+- **[ChurnShield](https://github.com/shahiil/ChurnShield)** — Machine learning for churn prediction and retention.
 
-I'm graduating in 2027 and open to graduate roles in **software engineering, backend development, AI/automation and cybersecurity** in Mumbai and Bengaluru. I also enjoy learning by building and sharing technical projects.
+## Stack
 
-<p align="center"><a href="https://github.com/search?q=author%3Ashahiil+is%3Apublic&amp;type=commits&amp;s=committer-date&amp;o=desc">Latest public commits</a> &nbsp;·&nbsp; <a href="https://shahiil.vercel.app">Explore my portfolio</a></p>
+![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-30363d?style=flat-square&logo=cplusplus&logoColor=white)  
+![React](https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-30363d?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-30363d?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-30363d?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-30363d?style=flat-square&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-30363d?style=flat-square&logo=mongodb&logoColor=white)  
+![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-30363d?style=flat-square&logo=git&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-30363d?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-30363d?style=flat-square&logo=pytorch&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-30363d?style=flat-square&logo=ollama&logoColor=white)
+
+---
+
+Open to graduate software engineering, AI/automation and cybersecurity roles in Mumbai and Bengaluru from July 2027.
