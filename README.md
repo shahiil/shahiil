@@ -28,7 +28,21 @@ I’m a final-year Computer Engineering student at SFIT, Mumbai, with Honours in
 - [CSI SFIT — Chairperson, 2025–26](https://www.linkedin.com/in/shahiil-shet/)
 - [Django workshop — Facilitator](https://www.linkedin.com/feed/update/urn:li:activity:7523061188818006017/)
 
-<p><a href="https://www.linkedin.com/in/shahiil-shet/"><img src="https://img.shields.io/badge/AIG-Shields%20Up%20simulation-566C60?style=flat-square" alt="AIG Shields Up job simulation"></a> <a href="https://www.linkedin.com/in/shahiil-shet/"><img src="https://img.shields.io/badge/Deloitte-Cyber%20simulation-566C60?style=flat-square" alt="Deloitte cyber job simulation"></a> <a href="https://github.com/shahiil?achievement=pull-shark&amp;tab=achievements"><img src="https://img.shields.io/badge/GitHub-Pull%20Shark-55788C?style=flat-square" alt="Pull Shark"></a> <a href="https://github.com/shahiil?achievement=quickdraw&amp;tab=achievements"><img src="https://img.shields.io/badge/GitHub-Quickdraw-55788C?style=flat-square" alt="Quickdraw"></a></p>
+<p><a href="https://github.com/shahiil?achievement=pull-shark&amp;tab=achievements"><img src="https://img.shields.io/badge/GitHub-Pull%20Shark-55788C?style=flat-square" alt="Pull Shark"></a> <a href="https://github.com/shahiil?achievement=quickdraw&amp;tab=achievements"><img src="https://img.shields.io/badge/GitHub-Quickdraw-55788C?style=flat-square" alt="Quickdraw"></a></p>
+
+## Certificates &amp; learning
+
+<img src="./workbench-v2/credentials.svg" width="100%" alt="Five completed cybersecurity job simulations on Forage, June 2026.">
+
+| Program | Provider / Issued | Certificate |
+| :--- | :--- | :---: |
+| **AIG** — Shields Up: Cybersecurity Job Simulation | Forage · Jun 2026 | [View PDF ↗](https://www.theforage.com/completion-certificates/4nAmAbTbHbnGMNSyo/2ZFnEGEDKTQMtEv9C_4nAmAbTbHbnGMNSyo_6a148a91f17da767f9d4c9fb_1780395520693_completion_certificate.pdf) |
+| **Deloitte Australia** — Cyber Job Simulation | Forage · Jun 2026 | [View PDF ↗](https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6a148a91f17da767f9d4c9fb_1780395186745_completion_certificate.pdf) |
+| **Commonwealth Bank** — Introduction to Cybersecurity Job Simulation | Forage · Jun 2026 | [View PDF ↗](https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/x52Jy9s26xNbZkTQ7_2sNmYuurxgpFYawco_6a148a91f17da767f9d4c9fb_1780389012244_completion_certificate.pdf) |
+| **Mastercard** — Cybersecurity Job Simulation | Forage · Jun 2026 | [View PDF ↗](https://www.theforage.com/completion-certificates/mfxGwGDp6WkQmtmTf/vcKAB5yYAgvemepGQ_mfxGwGDp6WkQmtmTf_6a148a91f17da767f9d4c9fb_1780382988396_completion_certificate.pdf) |
+| **Tata** — Cybersecurity Analyst Job Simulation | Forage · Jun 2026 | [View PDF ↗](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gmf3ypEXBj2wvfQWC_ifobHAoMjQs9s6bKS_6a148a91f17da767f9d4c9fb_1780381199362_completion_certificate.pdf) |
+
+[See all credentials on LinkedIn ↗](https://www.linkedin.com/in/shahiil-shet/details/certifications/)
 
 ## Toolbox
 
